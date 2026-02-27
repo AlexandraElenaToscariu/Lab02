@@ -19,7 +19,7 @@ public class Student {
 		return id+"\t"+last_name +"\t" +first_name;
 	}
 	
-	//ceva
+	//ceva2
 	void print(){
 		int x = 100;
 	}
